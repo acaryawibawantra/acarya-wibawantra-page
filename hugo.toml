@@ -137,6 +137,11 @@ enableGitInfo = true
   weight = 7
 
 [[menu.main]]
+  name = "iOS / Swift"
+  url = "/ios/"
+  weight = 8
+
+[[menu.main]]
   name = "Archives"
   url = "/archives/"
   weight = 10
