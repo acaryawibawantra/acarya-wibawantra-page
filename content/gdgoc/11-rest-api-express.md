@@ -1,4 +1,4 @@
----
+hugo---
 title: "Modul 3.3: REST API Dasar dengan Node.js (Express, tanpa Database)"
 date: 2026-05-15
 weight: 11
