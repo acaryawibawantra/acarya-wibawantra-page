@@ -1,5 +1,5 @@
 baseURL = "https://acaryawibawantra.xyz/"
-languageCode = "en"
+locale = "en"
 defaultContentLanguage = "en"
 title = "Acarya Wibawantra"
 theme = "PaperMod"
